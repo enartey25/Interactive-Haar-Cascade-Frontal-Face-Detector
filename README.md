@@ -110,7 +110,7 @@ Here’s how the detector was developed and optimized:
    - Haar cascades require frontal faces, so small head movements caused detection failures.  
 
 3. **Scale Factor Adjustment:**  
-   - Reduced `scaleFactor` to 1.01. This improved stability but came with a slight FPS trade-off.  
+   - Reduced `scaleFactor` to 1.01 and later to 1.0075. This improved stability but came with a slight FPS trade-off.  
 
 4. **MinSize Calibration:**  
    - Initially used **15% of frame width/height**, but there were still many small false positives.  

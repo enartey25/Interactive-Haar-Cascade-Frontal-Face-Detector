@@ -1,13 +1,12 @@
-import cv2 as cv
+import cv2 as cv #Importing the OpenCV library
 
 
-isFace = 0
-face_detector = cv.CascadeClassifier('haar_face.xml')
+face_detector = cv.CascadeClassifier('haar_face.xml') #Replace with the name of the frontal face cascade if different.
 live_feed = cv.VideoCapture(0)
 isTrue, frame = live_feed.read()
-(height, width) = frame.shape[:2]
+(height, width) = frame.shape[:2] 
  
-
+#Creating the GUI and trackbars.
 def nothing(x):
     pass
 
@@ -21,7 +20,7 @@ cv.createTrackbar('Maxsize Width', 'Face Detector with Minsize and Maxsize track
 cv.createTrackbar('Maxsize Height', 'Face Detector with Minsize and Maxsize trackbars', 200, height, nothing)
 
 
-
+#Reading and displaying the video, responding to changes in the trackbars, displaying a green rectangle over the detected face.
 while True:
     minw = cv.getTrackbarPos('Minsize Width', 'Face Detector with Minsize and Maxsize trackbars')
     minh = cv.getTrackbarPos('Minsize Height', 'Face Detector with Minsize and Maxsize trackbars')
@@ -33,11 +32,11 @@ while True:
 
     isTrue, frame = live_feed.read()
     
-    if not isTrue:
+    if not isTrue: #Error handling in case the webcam cannot be used
         print("Frame cannot be read")
         break
     else:
-        gray = cv.cvtColor(frame, cv.COLOR_BGR2GRAY)
+        gray = cv.cvtColor(frame, cv.COLOR_BGR2GRAY) #Convert to grayscale to reduce memory needed to process
         face = face_detector.detectMultiScale(gray, 1.0075, neighbours, minSize=(minw, minh), maxSize=(maxw, maxh))
         for (x, y, w, h) in face:
             cv.rectangle(frame, (x, y), (x+w, y+h), (0, 255, 0), 2)
@@ -48,3 +47,4 @@ while True:
 
 live_feed.release()
 cv.destroyAllWindows()
+

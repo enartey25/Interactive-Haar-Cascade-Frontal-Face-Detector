@@ -9,7 +9,7 @@ Have you ever wondered **how apps like Zoom and Snapchat detect your face**?
 
 This project makes use of **Haar Cascade-based frontal face detection**, one of the classical computer vision techniques introduced by **Paul Viola** and **Michael Jones** in 2001. Their innovation allowed for fast CPU-based face detection in a time where GPUs weren't the norm.
 
-Although Haar cascades in modern times have been replaved by **Convolutional Neural Networks**, they are still used in lightweight applications, such as microcontrollers with limited RAM. 
+Although Haar cascades in modern times have been replaced by **Convolutional Neural Networks**, they are still used in lightweight applications, such as microcontrollers with limited RAM. 
 
 I created this project to explore real-time face detection with a GUI, so I can experiment with parameter tuning and experience the pros and cons of classical CV techniques firsthand.
 

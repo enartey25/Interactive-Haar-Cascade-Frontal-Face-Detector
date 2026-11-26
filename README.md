@@ -1,5 +1,27 @@
-# Interactive-Haar-Cascade-Frontal-Face-Detector
-A real-time, webcam-based face detection tool built with OpenCV. Tune parameters like min/max face size and detection confidence using live trackbars for customizable and accurate face detection.
+<!-- readme-art:start -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <img src="assets/readme/hero-light.svg" width="100%" alt="Haar Face Detector: Real-time webcam face detection with Viola-Jones Haar cascades, tunable live with sliders for size and stability.">
+</picture>
+
+<img src="https://img.shields.io/badge/status-shipped-ff3b30?style=for-the-badge&labelColor=0a0a0a" alt="status: shipped"> <img src="https://img.shields.io/badge/library-OpenCV%204.8%2B-ff3b30?style=for-the-badge&labelColor=0a0a0a" alt="library: OpenCV 4.8+">
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stats-dark.svg">
+  <img src="assets/readme/stats-light.svg" width="100%" alt="2001 Viola-Jones, still on CPU; 5 live tuning sliders; 0 GPU needed">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/flow-dark.svg">
+  <img src="assets/readme/flow-light.svg" width="100%" alt="How it works: Capture → Grayscale → Detect → Tune">
+</picture>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,opencv&theme=dark" alt="Built with: python, opencv"></p>
+<!-- readme-art:end -->
 
 ---
 
@@ -160,4 +182,4 @@ Here’s how the detector was developed and optimized:
 
 ## License
 
-MIT License – see [LICENSE](LICENSE)  
+MIT License – see [LICENSE](LICENSE)
